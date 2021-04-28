@@ -9,6 +9,10 @@ http://www.naturalearthdata.com/downloads/
 ## DIVA-GIS
 >DIVA-GIS is a free computer program for mapping and geographic data analysis (a geographic information system (GIS). With DIVA-GIS you can make maps of the world, or of a very small area, using, for example, state boundaries, rivers, a satellite image, and the locations of sites where an animal species was observed. We also provide free spatial data for the whole world that you can use in DIVA-GIS or other programs.
 
+## MassGIS
+> MassGIS is the state’s one-stop-shop for interactive maps and associated descriptive information. You can view and explore our extensive library of map information using our on-line mapping viewer, OLIVER and other web maps. GIS users can access data and web services for their software and applications. MassGIS also coordinates GIS activities in state and local government and sets GIS data standards.
+https://www.mass.gov/orgs/massgis-bureau-of-geographic-information
+
 # Raster Data
 ## Earth Explorer
 >The USGS Earth Explorer data portal is your one stop shop for obtaining geo-spatial datasets from our extensive collections. Users can navigate via interactive map or text search to obtain Landsat satellite imagery, Radar data, UAS data, digital line graphs, digital elevation model data, aerial photos, Sentinel satellite data, some commercial satellite imagery including IKONOS and OrbView3, land cover data, digital map data from the National Map, and many other datasets. Users can search by exact location via the interactive map or input specific coordinates to view what data types are available.
