@@ -1,4 +1,10 @@
 # Raster and Vector
+## USGS Mineral Resources Online Spatial Data
+https://tin.er.usgs.gov/
+
+## MIT Geodata Repository
+https://libguides.mit.edu/gis/Geodata
+
 ## Natural Earth Data 
 > Natural Earth is a public domain map dataset available at 1:10m, 1:50m, and 1:110 million scales. Featuring tightly integrated vector and raster data, with Natural Earth you can make a variety of visually pleasing, well-crafted maps with cartography or GIS software.
 
@@ -12,6 +18,16 @@ http://www.naturalearthdata.com/downloads/
 ## MassGIS
 > MassGIS is the state’s one-stop-shop for interactive maps and associated descriptive information. You can view and explore our extensive library of map information using our on-line mapping viewer, OLIVER and other web maps. GIS users can access data and web services for their software and applications. MassGIS also coordinates GIS activities in state and local government and sets GIS data standards.
 https://www.mass.gov/orgs/massgis-bureau-of-geographic-information
+
+## United States Department of Agriculture Data Gateway
+https://datagateway.nrcs.usda.gov/GDGHome_StatusMaps.aspx
+
+# Vector Data
+## United States Census
+https://www.census.gov/geographies/mapping-files.html
+
+## HUD USPS ZIP CODE CROSSWALK FILES
+https://www.huduser.gov/portal/datasets/usps_crosswalk.html
 
 # Raster Data
 ## Earth Explorer
