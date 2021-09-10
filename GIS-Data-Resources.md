@@ -51,6 +51,9 @@ https://www.census.gov/geographies/mapping-files.html
 https://www.huduser.gov/portal/datasets/usps_crosswalk.html
 
 # Raster Data
+## The National Geological Map Database - USGS and AASG
+https://ngmdb.usgs.gov/ngmdb/ngmdb_home.html
+
 ## NASA Earth Observatory - Night Lights 
 https://earthobservatory.nasa.gov/images/79765/night-lights-2012-map
 
