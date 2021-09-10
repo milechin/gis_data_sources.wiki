@@ -40,6 +40,9 @@ https://www.mass.gov/orgs/massgis-bureau-of-geographic-information
 https://datagateway.nrcs.usda.gov/GDGHome_StatusMaps.aspx
 
 # Vector Data
+## TIGER Data Products - US Census Bureau
+https://www.census.gov/programs-surveys/geography/guidance/tiger-data-products-guide.html 
+
 ## GADM 
 > GADM provides maps and spatial data for all countries and their sub-divisions. You can browse our maps or download the data to make your own maps.
 https://gadm.org/
